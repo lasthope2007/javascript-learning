@@ -1,8 +1,8 @@
 # Learning Progress
 
-> Current status: **1 topic in progress**  
-> Completed roadmap topics: **0 / 12**  
-> Overall completion: **0%** (in-progress work is not counted as completed)
+> Completed roadmap topics: **3 / 12**  
+> Topics in progress: **1**  
+> Overall completion: **25%**
 
 ![Progress chart](assets/progress.svg)
 
@@ -10,9 +10,9 @@
 
 | Topic | Status | Notes |
 |---|---|---|
-| JavaScript fundamentals | ⬜ Not started | |
-| Variables and data types | ⬜ Not started | |
-| Operators and expressions | ⬜ Not started | |
+| JavaScript fundamentals | ✅ Completed | Core JavaScript introduction and basic program structure. |
+| Variables and data types | ✅ Completed | Variables and the foundational values/data types covered so far. |
+| Operators and expressions | ✅ Completed | Basic operators and expressions covered in the learning roadmap. |
 | Conditions | 🟡 In progress | Learned if/else/else if, comparison operators, AND/OR/NOT, combined conditions, and Nested If. See [Conditions notes](lessons/04-conditions.md). |
 | Loops | ⬜ Not started | |
 | Functions | ⬜ Not started | |
@@ -38,4 +38,4 @@
 3. Keep a short note of the latest lesson or practice session.
 4. Do not count topics that have only been introduced as completed.
 
-**Last updated:** 2026-12-18 — Conditions study session.
+**Last updated:** 2026-12-18 — Topics 01–03 marked complete; Conditions remains in progress.
