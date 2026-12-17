@@ -8,7 +8,7 @@
 
 [Learning Progress](progress.md) · [Lessons](lessons/README.md)
 
-![Progress](assets/progress.svg)
+![Progress](assets/progress.svg?v=20261218)
 
 </div>
 
