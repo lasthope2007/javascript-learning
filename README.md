@@ -27,9 +27,9 @@ This repository is our single source of truth for learning JavaScript.
 
 | # | Topic | Status |
 |---:|---|---|
-| 01 | JavaScript fundamentals | ⬜ Not started |
-| 02 | Variables and data types | ⬜ Not started |
-| 03 | Operators and expressions | ⬜ Not started |
+| 01 | JavaScript fundamentals | ✅ Completed |
+| 02 | Variables and data types | ✅ Completed |
+| 03 | Operators and expressions | ✅ Completed |
 | 04 | Conditions | 🟡 In progress |
 | 05 | Loops | ⬜ Not started |
 | 06 | Functions | ⬜ Not started |
