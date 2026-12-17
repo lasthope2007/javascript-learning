@@ -30,7 +30,7 @@ This repository is our single source of truth for learning JavaScript.
 | 01 | JavaScript fundamentals | ⬜ Not started |
 | 02 | Variables and data types | ⬜ Not started |
 | 03 | Operators and expressions | ⬜ Not started |
-| 04 | Conditions | ⬜ Not started |
+| 04 | Conditions | 🟡 In progress |
 | 05 | Loops | ⬜ Not started |
 | 06 | Functions | ⬜ Not started |
 | 07 | Arrays and objects | ⬜ Not started |
@@ -42,9 +42,17 @@ This repository is our single source of truth for learning JavaScript.
 
 > We only mark a topic complete after its concepts and exercises are understood.
 
+## Current focus: Conditions
+
+Learned: `if`, `else`, `else if`, condition order, `=` vs `==` vs `===`, logical operators (`&&`, `||`, `!`), combined conditions, and Nested If.
+
+Remaining: `switch / case`, Ternary, Truthy/Falsy, mixed independent exercises, and a small practical project.
+
+See the detailed [Conditions lesson notes](lessons/04-conditions.md).
+
 ## Update workflow
 
-When a study session is finished, tell the assistant what was covered. The lesson notes, roadmap, progress chart, and this README will be updated consistently. A GitHub commit is made when requested.
+When a study session is finished, tell the assistant what was covered. The lesson notes, roadmap, progress chart, and this README will be updated consistently. A GitHub commit is made for requested repository updates.
 
 ## Repository structure
 
@@ -56,7 +64,8 @@ javascript-learning/
 │   ├── javascript-animation.svg
 │   └── progress.svg
 └── lessons/
-    └── README.md
+    ├── README.md
+    └── 04-conditions.md
 ```
 
 ---
