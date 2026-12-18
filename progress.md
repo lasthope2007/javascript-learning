@@ -1,8 +1,8 @@
 # Learning Progress
 
-> Completed roadmap topics: **3 / 12**  
-> Topics in progress: **1**  
-> Overall completion: **25%**
+> Completed roadmap topics: **4 / 12**  
+> Topics in progress: **0**  
+> Overall completion: **33%**
 
 ![Progress chart](assets/progress.svg)
 
@@ -11,10 +11,10 @@
 | Topic | Status | Notes |
 |---|---|---|
 | JavaScript fundamentals | ✅ Completed | Core JavaScript introduction and basic program structure. |
-| Variables and data types | ✅ Completed | Variables and the foundational values/data types covered so far. |
-| Operators and expressions | ✅ Completed | Basic operators and expressions covered in the learning roadmap. |
-| Conditions | 🟡 In progress | Learned if/else/else if, comparison operators, AND/OR/NOT, combined conditions, and Nested If. See [Conditions notes](lessons/04-conditions.md). |
-| Loops | ⬜ Not started | |
+| Variables and data types | ✅ Completed | Variables and foundational values/data types. |
+| Operators and expressions | ✅ Completed | Arithmetic, comparison, and logical expressions. |
+| Conditions | ✅ Completed | if/else, else if, nested if, comparison and logical operators, switch/case, ternary, truthy/falsy, and Student Grade System project. |
+| Loops | ⬜ Not started | Next chapter. |
 | Functions | ⬜ Not started | |
 | Arrays and objects | ⬜ Not started | |
 | DOM and events | ⬜ Not started | |
@@ -23,13 +23,15 @@
 | Modules, error handling, and tools | ⬜ Not started | |
 | Practical projects | ⬜ Not started | |
 
-## Next steps in Conditions
+## Latest milestone
 
-1. Learn `switch / case`.
-2. Learn the Ternary operator (`? :`).
-3. Learn Truthy and Falsy values.
-4. Solve mixed exercises independently.
-5. Build a small practical project and complete the final review.
+**Chapter 04 — Conditions** completed on 2026-12-19.
+
+The chapter included if/else, else if, nested conditions, comparison and logical operators, switch/case, ternary, truthy/falsy values, and the Student Grade System project.
+
+## Next step
+
+Start **Chapter 05 — Loops**. It will be marked as in progress after the first lesson begins.
 
 ## Update rules
 
@@ -38,4 +40,4 @@
 3. Keep a short note of the latest lesson or practice session.
 4. Do not count topics that have only been introduced as completed.
 
-**Last updated:** 2026-12-18 — Topics 01–03 marked complete; Conditions remains in progress.
+**Last updated:** 2026-12-19
