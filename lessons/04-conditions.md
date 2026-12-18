@@ -1,54 +1,62 @@
 # Conditions — شرط‌ها
 
-**Status:** 🟡 In progress  
-**Last studied:** 2026-12-18
+**Status:** ✅ Completed  
+**Completed:** 2026-12-19  
+**Project:** Student Grade System
 
-## What has been learned
+## Concepts covered
 
 - [x] `if` — اجرای کد بر اساس یک شرط
 - [x] `else` — مسیر جایگزین وقتی شرط برقرار نیست
 - [x] `else if` — بررسی چند شرط به‌ترتیب
 - [x] ترتیب بررسی شرط‌ها؛ اولین شرط درست انتخاب می‌شود.
-- [x] تفاوت assignment و comparison:
+- [x] تفاوت عملگرها:
   - `=` برای مقداردهی
-  - `==` برای مقایسه همراه با تبدیل نوع در صورت نیاز
+  - `==` برای مقایسه همراه با تبدیل نوع احتمالی
   - `===` برای مقایسه سخت‌گیرانه مقدار و نوع
 - [x] عملگرهای منطقی:
   - `&&` — AND؛ همه شرط‌ها باید درست باشند.
   - `||` — OR؛ کافی است حداقل یکی درست باشد.
-  - `!` — NOT؛ مقدار منطقی را برعکس می‌کند.
-- [x] ترکیب چند شرط با عملگرهای منطقی
-- [x] Nested If — قرار دادن یک `if` داخل شرط دیگر
-- [x] ساختار آکولادها `{}` و اتصال درست `else` به `if` مربوط
+  - `!` — NOT؛ نتیجه منطقی را برعکس می‌کند.
+- [x] ترکیب چند شرط
+- [x] Nested If — قرار دادن یک شرط داخل شرط دیگر
+- [x] `switch / case` و نقش `break`
+- [x] Ternary operator — شکل کوتاه شرط با `? :`
+- [x] Truthy و Falsy — بررسی تبدیل مقادیر به Boolean در شرط‌ها
 
-## Example practiced
+## Example: validate a score
 
 ```javascript
-let age = 20;
-let hasTicket = true;
+let score = 21;
 
-if (age >= 18) {
-  if (hasTicket) {
-    console.log("Welcome");
+if (score <= 20 && score >= 0) {
+  if (score >= 18) {
+    console.log("Excellent");
   } else {
-    console.log("Buy a ticket");
+    console.log("Valid score, below excellent");
   }
 } else {
-  console.log("Too young");
+  console.log("Invalid score");
 }
 ```
 
-**Expected output:** `Welcome`
+**Expected output:** `Invalid score`
 
-The nested structure and brace placement were successfully written in the latest exercise.
+The range check must happen before grade classification so values outside the valid range are rejected.
 
-## Still to learn
+## Practical project: Student Grade System
 
-- [ ] `switch / case`
-- [ ] Ternary operator (`? :`)
-- [ ] Truthy and Falsy values
-- [ ] Independent mixed exercises from scratch
-- [ ] A small practical project using conditions
-- [ ] Final review before marking this chapter complete
+A small program applying conditional logic to classify a student's score. The project brought together range validation, comparison, and conditional branches.
 
-> This chapter remains in progress. Understanding output and writing the code independently are both required before completion.
+## Completion checklist
+
+- [x] Explain and write if/else/else if
+- [x] Arrange conditions in the correct order
+- [x] Use comparison and logical operators
+- [x] Write nested conditions
+- [x] Use switch/case and break
+- [x] Use the ternary operator
+- [x] Understand truthy/falsy values
+- [x] Complete the Student Grade System project
+
+**Chapter 04 is complete. Next: Chapter 05 — Loops.**
