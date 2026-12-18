@@ -8,7 +8,7 @@
 
 [Learning Progress](progress.md) · [Lessons](lessons/README.md)
 
-![Progress](assets/progress.svg?v=20261218)
+![Progress](assets/progress.svg?v=20261219)
 
 </div>
 
@@ -30,7 +30,7 @@ This repository is our single source of truth for learning JavaScript.
 | 01 | JavaScript fundamentals | ✅ Completed |
 | 02 | Variables and data types | ✅ Completed |
 | 03 | Operators and expressions | ✅ Completed |
-| 04 | Conditions | 🟡 In progress |
+| 04 | Conditions | ✅ Completed |
 | 05 | Loops | ⬜ Not started |
 | 06 | Functions | ⬜ Not started |
 | 07 | Arrays and objects | ⬜ Not started |
@@ -42,17 +42,28 @@ This repository is our single source of truth for learning JavaScript.
 
 > We only mark a topic complete after its concepts and exercises are understood.
 
-## Current focus: Conditions
+## Latest milestone: Conditions completed
 
-Learned: `if`, `else`, `else if`, condition order, `=` vs `==` vs `===`, logical operators (`&&`, `||`, `!`), combined conditions, and Nested If.
+Chapter 04 is complete. Topics covered:
 
-Remaining: `switch / case`, Ternary, Truthy/Falsy, mixed independent exercises, and a small practical project.
+- `if`, `else`, and `else if`
+- Condition order and comparison operators (`=`, `==`, `===`)
+- Logical operators: `&&`, `||`, `!`
+- Combined conditions and Nested If
+- `switch / case` and `break`
+- Ternary operator (`? :`)
+- Truthy and Falsy values
+- Practical project: **Student Grade System**
 
-See the detailed [Conditions lesson notes](lessons/04-conditions.md).
+See the [Conditions lesson notes](lessons/04-conditions.md).
+
+## Next chapter: Loops
+
+The next topics will be `while`, `for`, loop conditions, counters, and practical repetition exercises. This chapter will be marked in progress only when its lessons begin.
 
 ## Update workflow
 
-When a study session is finished, tell the assistant what was covered. The lesson notes, roadmap, progress chart, and this README will be updated consistently. A GitHub commit is made for requested repository updates.
+After each study session, the lesson notes, roadmap, progress chart, and this README are updated consistently when requested. A GitHub commit is made for requested repository updates.
 
 ## Repository structure
 
