@@ -1,10 +1,15 @@
 # Lesson Notes
 
-Each lesson will be added here as a separate Markdown file when we reach it.
+Each lesson is added here as a separate Markdown file as we reach it.
+
+## Available lessons
+
+- [04 — Conditions](04-conditions.md)
+- [05 — Loops](05-loops.md)
 
 ## Lesson format
 
-Every lesson will stay concise and include:
+Every lesson stays concise and includes:
 
 1. **Goal** — what you should understand.
 2. **Explanation** — plain-language notes.
