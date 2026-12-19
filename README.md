@@ -31,7 +31,7 @@ This repository is our single source of truth for learning JavaScript.
 | 02 | Variables and data types | ✅ Completed |
 | 03 | Operators and expressions | ✅ Completed |
 | 04 | Conditions | ✅ Completed |
-| 05 | Loops | ⬜ Not started |
+| 05 | Loops | ✅ Completed |
 | 06 | Functions | ⬜ Not started |
 | 07 | Arrays and objects | ⬜ Not started |
 | 08 | DOM and events | ⬜ Not started |
@@ -42,24 +42,26 @@ This repository is our single source of truth for learning JavaScript.
 
 > We only mark a topic complete after its concepts and exercises are understood.
 
-## Latest milestone: Conditions completed
+## Latest milestone: Loops completed
 
-Chapter 04 is complete. Topics covered:
+Chapter 05 covered:
 
-- `if`, `else`, and `else if`
-- Condition order and comparison operators (`=`, `==`, `===`)
-- Logical operators: `&&`, `||`, `!`
-- Combined conditions and Nested If
-- `switch / case` and `break`
-- Ternary operator (`? :`)
-- Truthy and Falsy values
-- Practical project: **Student Grade System**
+- The purpose of loops and repetition
+- `while`, `do...while`, and `for`
+- Iterating over arrays and strings with `for...of`
+- Iterating over object keys with `for...in`
+- `break` and `continue`
+- Nested loops and pattern generation
+- Infinite-loop concept and avoiding loops whose conditions never change
+- Practical exercises: countdowns, sums, even/odd numbers, multiples, multiplication table, and number/star patterns
 
-See the [Conditions lesson notes](lessons/04-conditions.md).
+The final practice work was a collection of Number & Pattern Generator exercises. Individual tasks were solved and a similar nested-loop pattern was completed independently; they were not assembled into one menu-driven application.
 
-## Next chapter: Loops
+See the [Loops lesson notes](lessons/05-loops.md).
 
-The next topics will be `while`, `for`, loop conditions, counters, and practical repetition exercises. This chapter will be marked in progress only when its lessons begin.
+## Next chapter: Functions
+
+The next chapter introduces reusable blocks of code, parameters, arguments, return values, and function scope.
 
 ## Update workflow
 
@@ -76,7 +78,8 @@ javascript-learning/
 │   └── progress.svg
 └── lessons/
     ├── README.md
-    └── 04-conditions.md
+    ├── 04-conditions.md
+    └── 05-loops.md
 ```
 
 ---
