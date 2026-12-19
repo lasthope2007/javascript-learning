@@ -1,8 +1,8 @@
 # Learning Progress
 
-> Completed roadmap topics: **4 / 12**  
+> Completed roadmap topics: **5 / 12**  
 > Topics in progress: **0**  
-> Overall completion: **33%**
+> Overall completion: **42%**
 
 ![Progress chart](assets/progress.svg)
 
@@ -14,8 +14,8 @@
 | Variables and data types | ✅ Completed | Variables and foundational values/data types. |
 | Operators and expressions | ✅ Completed | Arithmetic, comparison, and logical expressions. |
 | Conditions | ✅ Completed | if/else, else if, nested if, comparison and logical operators, switch/case, ternary, truthy/falsy, and Student Grade System project. |
-| Loops | ⬜ Not started | Next chapter. |
-| Functions | ⬜ Not started | |
+| Loops | ✅ Completed | while, do...while, for, for...of, for...in, break, continue, nested loops, loop counters, sums, multiples, multiplication table, and number/star pattern exercises. |
+| Functions | ⬜ Not started | Next chapter. |
 | Arrays and objects | ⬜ Not started | |
 | DOM and events | ⬜ Not started | |
 | Modern JavaScript (ES6+) | ⬜ Not started | |
@@ -25,13 +25,15 @@
 
 ## Latest milestone
 
-**Chapter 04 — Conditions** completed on 2026-12-19.
+**Chapter 05 — Loops** completed on 2026-12-19.
 
-The chapter included if/else, else if, nested conditions, comparison and logical operators, switch/case, ternary, truthy/falsy values, and the Student Grade System project.
+Practice included countdowns, even and odd numbers, range sums, counting multiples, array/string iteration, object-key iteration, break/continue, multiplication tables, and nested-loop patterns.
+
+The final Number & Pattern Generator work was completed as a set of focused exercises, not as one integrated menu-driven application. Some advanced pattern logic was demonstrated with guidance; independent practice confirmed the basic nested-loop pattern structure.
 
 ## Next step
 
-Start **Chapter 05 — Loops**. It will be marked as in progress after the first lesson begins.
+Start **Chapter 06 — Functions**.
 
 ## Update rules
 
