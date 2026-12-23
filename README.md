@@ -8,7 +8,7 @@
 
 [Learning Progress](progress.md) · [Lessons](lessons/README.md)
 
-![Progress](assets/progress.svg?v=loops-20261219)
+![50% complete (8 of 16 topics). In progress: Callbacks.](assets/progress.svg?v=callbacks-20261224)
 
 </div>
 
@@ -32,36 +32,27 @@ This repository is our single source of truth for learning JavaScript.
 | 03 | Operators and expressions | ✅ Completed |
 | 04 | Conditions | ✅ Completed |
 | 05 | Loops | ✅ Completed |
-| 06 | Functions | ⬜ Not started |
-| 07 | Arrays and objects | ⬜ Not started |
-| 08 | DOM and events | ⬜ Not started |
-| 09 | Modern JavaScript (ES6+) | ⬜ Not started |
-| 10 | Async JavaScript and Fetch API | ⬜ Not started |
-| 11 | Modules, error handling, and tools | ⬜ Not started |
-| 12 | Practical projects | ⬜ Not started |
+| 06.1 | Functions, parameters, return values, and arrow functions | ✅ Completed |
+| 06.2 | Scope, scope chain, and shadowing | ✅ Completed |
+| 06.3 | Closures | ✅ Completed |
+| 06.4 | Callbacks | 🟡 In Progress |
+| 06.5 | Higher-order functions | ⬜ Not Started |
+| 07 | Arrays and objects | ⬜ Not Started |
+| 08 | DOM and events | ⬜ Not Started |
+| 09 | Modern JavaScript (ES6+) | ⬜ Not Started |
+| 10 | Async JavaScript and Fetch API | ⬜ Not Started |
+| 11 | Modules, error handling, and tools | ⬜ Not Started |
+| 12 | Practical projects | ⬜ Not Started |
 
 > We only mark a topic complete after its concepts and exercises are understood.
 
-## Latest milestone: Loops completed
+## Latest milestone
 
-Chapter 05 covered:
+Functions, parameters, return values, and arrow functions are complete, along with scope, the scope chain, and shadowing. Closures have been learned and practiced.
 
-- The purpose of loops and repetition
-- `while`, `do...while`, and `for`
-- Iterating over arrays and strings with `for...of`
-- Iterating over object keys with `for...in`
-- `break` and `continue`
-- Nested loops and pattern generation
-- Infinite-loop concept and avoiding loops whose conditions never change
-- Practical exercises: countdowns, sums, even/odd numbers, multiples, multiplication table, and number/star patterns
+## Current focus and next steps
 
-The final practice work was a collection of Number & Pattern Generator exercises. Individual tasks were solved and a similar nested-loop pattern was completed independently; they were not assembled into one menu-driven application.
-
-See the [Loops lesson notes](lessons/05-loops.md).
-
-## Next chapter: Functions
-
-The next chapter introduces reusable blocks of code, parameters, arguments, return values, and function scope.
+Continue practicing callbacks by passing a function as an argument and calling it from another function. Next, study higher-order functions that accept or return functions, then apply callbacks to array methods while studying arrays and objects.
 
 ## Update workflow
 

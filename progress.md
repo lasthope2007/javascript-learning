@@ -1,10 +1,11 @@
 # Learning Progress
 
-> Completed roadmap topics: **5 / 12**  
-> Topics in progress: **0**  
-> Overall completion: **42%**
+> - Completed roadmap topics: **8 / 16**
+> - Topics in progress: **1**
+> - Topics not started: **7**
+> - Overall completion: **50%**
 
-![Progress chart](assets/progress.svg)
+![50% complete (8 of 16 topics). In progress: Callbacks.](assets/progress.svg?v=callbacks-20261224)
 
 ## Completion log
 
@@ -15,25 +16,25 @@
 | Operators and expressions | ✅ Completed | Arithmetic, comparison, and logical expressions. |
 | Conditions | ✅ Completed | if/else, else if, nested if, comparison and logical operators, switch/case, ternary, truthy/falsy, and Student Grade System project. |
 | Loops | ✅ Completed | while, do...while, for, for...of, for...in, break, continue, nested loops, loop counters, sums, multiples, multiplication table, and number/star pattern exercises. |
-| Functions | ⬜ Not started | Next chapter. |
-| Arrays and objects | ⬜ Not started | |
-| DOM and events | ⬜ Not started | |
-| Modern JavaScript (ES6+) | ⬜ Not started | |
-| Async JavaScript and Fetch API | ⬜ Not started | |
-| Modules, error handling, and tools | ⬜ Not started | |
-| Practical projects | ⬜ Not started | |
+| Functions, parameters, return values, and arrow functions | ✅ Completed | Function definitions and calls, parameters and arguments, return values, and arrow function syntax. |
+| Scope, scope chain, and shadowing | ✅ Completed | Scope boundaries, lookup through enclosing scopes, and shadowed names. |
+| Closures | ✅ Completed | Learned and practiced how functions retain access to their lexical scope. |
+| Callbacks | 🟡 In Progress | Practice passing a function as an argument and invoking it inside the receiving function. |
+| Higher-order functions | ⬜ Not Started | Study functions that accept or return functions after practicing callbacks. |
+| Arrays and objects | ⬜ Not Started | Start with array indexing and iteration, then use callbacks with `forEach`, `map`, `filter`, and `reduce`. Learn object properties, methods, and nested data. |
+| DOM and events | ⬜ Not Started | Select and update elements, handle events, and work with forms. |
+| Modern JavaScript (ES6+) | ⬜ Not Started | Continue with template literals, destructuring, rest and spread, and classes. |
+| Async JavaScript and Fetch API | ⬜ Not Started | Learn promises and `async`/`await`, then make requests with `fetch`, read JSON, and handle request failures. |
+| Modules, error handling, and tools | ⬜ Not Started | Use `import` and `export`, handle errors with `try`/`catch`, and practice debugging. |
+| Practical projects | ⬜ Not Started | Combine the roadmap topics in small projects. |
 
 ## Latest milestone
 
-**Chapter 05 — Loops** completed on 2026-12-19.
-
-Practice included countdowns, even and odd numbers, range sums, counting multiples, array/string iteration, object-key iteration, break/continue, multiplication tables, and nested-loop patterns.
-
-The final Number & Pattern Generator work was completed as a set of focused exercises, not as one integrated menu-driven application. Some advanced pattern logic was demonstrated with guidance; independent practice confirmed the basic nested-loop pattern structure.
+Functions, parameters, return values, arrow functions, scope, scope chain, and shadowing have been learned. Closures have been learned and practiced.
 
 ## Next step
 
-Start **Chapter 06 — Functions**.
+Continue **Callbacks**, then study **Higher-order functions** before moving on to **Arrays and objects**.
 
 ## Update rules
 
@@ -41,5 +42,6 @@ Start **Chapter 06 — Functions**.
 2. Update the table and chart together.
 3. Keep a short note of the latest lesson or practice session.
 4. Do not count topics that have only been introduced as completed.
+5. Calculate completion by dividing completed roadmap rows by all roadmap rows and rounding to the nearest whole percentage.
 
-**Last updated:** 2026-12-19
+**Last updated:** 2026-12-24
