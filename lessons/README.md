@@ -1,21 +1,20 @@
-# Lesson Notes
+<div dir="rtl">
 
-Each lesson is added here as a separate Markdown file as we reach it.
+# یادداشت‌های درس
 
-## Available lessons
+- [۰۴ — شرط‌ها (Conditions)](04-conditions.md)
+- [۰۵ — حلقه‌ها (Loops)](05-loops.md)
+- [۰۶ — توابع (Functions)](06-functions.md)
+- [۰۷ — توابع پیکانی (Arrow Functions)](07-arrow-functions.md)
+- [۰۸ — محدودهٔ دسترسی (Scope)](08-scope.md)
+- [۰۹ — زنجیرهٔ محدوده‌ها (Scope Chain)](09-scope-chain.md)
+- [۱۰ — پوشاندن نام (Shadowing)](10-shadowing.md)
+- [۱۱ — Closure](11-closures.md) · درس فعلی
 
-- [04 — Conditions](04-conditions.md)
-- [05 — Loops](05-loops.md)
+## قالب یادداشت‌ها
 
-## Lesson format
+هر درس با معرفی، توضیح ساده و مفاهیم مهم آغاز می‌شود. مثال JavaScript، توضیح قدم‌به‌قدم و خروجی مورد انتظار در ادامه می‌آیند. در پایان، اشتباه‌های رایج، تمرین عملی و معیار پایان را می‌بینی.
 
-Every lesson stays concise and includes:
+برای تمرین فعلی به [پروژهٔ مدیر موجودی](../projects/inventory-with-closures.md) برو. وضعیت هر موضوع در [گزارش پیشرفت](../progress.md) ثبت شده است.
 
-1. **Goal** — what you should understand.
-2. **Explanation** — plain-language notes.
-3. **Examples** — practical code with expected output.
-4. **Common mistakes** — things to watch for.
-5. **Exercises** — tasks to solve independently.
-6. **Completion check** — move forward only when the exercises are understood.
-
-No empty lesson files and no marking future topics as completed.
+</div>

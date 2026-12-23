@@ -1,91 +1,73 @@
-<div align="center">
+<p align="center">
+  <img src="assets/javascript-animation.svg" alt="نشان جاوااسکریپت" width="160">
+</p>
 
-<img src="assets/javascript-animation.svg" alt="Animated JavaScript logo" width="180" />
+<div dir="rtl">
 
-# JavaScript Learning Journey
+# یادگیری جاوااسکریپت برای توسعهٔ بک‌اند
 
-**A practical, step-by-step path from fundamentals to building real projects.**
+این مخزن مسیر یادگیری یک دانشجوی مهندسی کامپیوتر را ثبت می‌کند. هدف این است که از نوشتن برنامه‌های کوچک با JavaScript به ساخت، آزمودن و نگه‌داری APIهای بک‌اند با Node.js برسد.
 
-[Learning Progress](progress.md) · [Lessons](lessons/README.md)
+## وضعیت یادگیری
 
-![Progress](assets/progress.svg?v=loops-20261219)
+مبانی JavaScript، شرط‌ها، حلقه‌ها، توابع، پارامترها و مقدار بازگشتی، Arrow Function و مباحث Scope، از جمله Scope Chain و Shadowing، آموخته شده‌اند. موضوع فعلی **Closure** با وضعیت **In Progress** است. مفهوم آن روشن است و قدم بعدی پیاده‌سازی مستقل [مدیر موجودی با Closure](projects/inventory-with-closures.md) است.
 
-</div>
+![پیشرفت نقشهٔ راه، ۲ مرحله از ۲۰ مرحله تکمیل شده‌اند و مرحلهٔ Closure در جریان است](assets/progress.svg?v=closures)
 
----
+جزئیات وضعیت هر موضوع و شواهد تمرین در [گزارش پیشرفت](progress.md) ثبت شده‌اند.
 
-## How this repository works
+## مسیر یادگیری
 
-This repository is our single source of truth for learning JavaScript.
+قدم بعد از Closure، کار با آرایه‌ها و اشیا و سپس JavaScript مدرن است. مسیر با کد ناهم‌زمان، HTTP و ماژول‌ها ادامه پیدا می‌کند و به Node.js، Express، طراحی REST API، پایگاه داده و امنیت بک‌اند می‌رسد. تمرین‌ها و معیار پایان هر مرحله در [نقشهٔ راه](ROADMAP.md) آمده‌اند.
 
-- **Short lessons:** clear explanations, practical examples, and key takeaways.
-- **Exercises:** small tasks to check understanding before moving on.
-- **Progress tracking:** completed lessons and the progress chart are updated together.
-- **Git history:** each meaningful update is committed when requested.
+## ابزارها
 
-## Learning roadmap
+- **JavaScript و Node.js** برای نوشتن و اجرای مثال‌ها و تمرین‌ها.
+- **Console مرورگر** برای آزمایش‌های کوتاه و تمرین‌های محدود DOM.
+- **Markdown، Git و GitHub** برای ثبت یادداشت‌ها، تغییرات و شواهد پیشرفت.
+- **npm، Express و PostgreSQL** ابزارهای مرحله‌های بعدی بک‌اند هستند.
 
-| # | Topic | Status |
-|---:|---|---|
-| 01 | JavaScript fundamentals | ✅ Completed |
-| 02 | Variables and data types | ✅ Completed |
-| 03 | Operators and expressions | ✅ Completed |
-| 04 | Conditions | ✅ Completed |
-| 05 | Loops | ✅ Completed |
-| 06 | Functions | ⬜ Not started |
-| 07 | Arrays and objects | ⬜ Not started |
-| 08 | DOM and events | ⬜ Not started |
-| 09 | Modern JavaScript (ES6+) | ⬜ Not started |
-| 10 | Async JavaScript and Fetch API | ⬜ Not started |
-| 11 | Modules, error handling, and tools | ⬜ Not started |
-| 12 | Practical projects | ⬜ Not started |
+## روش مطالعه
 
-> We only mark a topic complete after its concepts and exercises are understood.
+1. در هر نوبت یک مفهوم تازه را با توضیح سادهٔ فارسی و یک مثال عملی یاد بگیر. بعد از آموزش به سؤال‌ها یا تمرین برس.
+2. خروجی مثال را پیش‌بینی کن، کد را اجرا کن و تغییر مقدارها یا ترتیب اجرا را خط‌به‌خط توضیح بده.
+3. هر بار یک تمرین انجام بده. پس از درک مفهوم و رسیدن به معیار پایان آن، به موضوع بعدی برو.
+4. موضوع‌های جاافتاده را فقط در صورت نیاز مرور کن. وقت تمرین را به کدنویسی و مفاهیم پرکاربرد در بک‌اند اختصاص بده.
 
-## Latest milestone: Loops completed
+## ساختار مخزن
 
-Chapter 05 covered:
-
-- The purpose of loops and repetition
-- `while`, `do...while`, and `for`
-- Iterating over arrays and strings with `for...of`
-- Iterating over object keys with `for...in`
-- `break` and `continue`
-- Nested loops and pattern generation
-- Infinite-loop concept and avoiding loops whose conditions never change
-- Practical exercises: countdowns, sums, even/odd numbers, multiples, multiplication table, and number/star patterns
-
-The final practice work was a collection of Number & Pattern Generator exercises. Individual tasks were solved and a similar nested-loop pattern was completed independently; they were not assembled into one menu-driven application.
-
-See the [Loops lesson notes](lessons/05-loops.md).
-
-## Next chapter: Functions
-
-The next chapter introduces reusable blocks of code, parameters, arguments, return values, and function scope.
-
-## Update workflow
-
-After each study session, the lesson notes, roadmap, progress chart, and this README are updated consistently when requested. A GitHub commit is made for requested repository updates.
-
-## Repository structure
+<div dir="ltr">
 
 ```text
 javascript-learning/
 ├── README.md
+├── ROADMAP.md
 ├── progress.md
 ├── assets/
 │   ├── javascript-animation.svg
 │   └── progress.svg
-└── lessons/
-    ├── README.md
-    ├── 04-conditions.md
-    └── 05-loops.md
+├── lessons/
+│   ├── README.md
+│   ├── 04-conditions.md
+│   ├── 05-loops.md
+│   ├── 06-functions.md
+│   ├── 07-arrow-functions.md
+│   ├── 08-scope.md
+│   ├── 09-scope-chain.md
+│   ├── 10-shadowing.md
+│   └── 11-closures.md
+└── projects/
+    └── inventory-with-closures.md
 ```
 
----
+</div>
 
-<div align="center">
+پوشهٔ [درس‌ها](lessons/README.md) فهرست یادداشت‌ها را دارد. پوشهٔ [پروژه‌ها](projects/) صورت‌مسئله و معیار پذیرش تمرین‌های عملی را نگه می‌دارد.
 
-**Learn it. Practice it. Understand it. Then move forward.**
+## شروع کار با مخزن
+
+1. [یادداشت Closure](lessons/11-closures.md) را بخوان و خروجی مثال شمارنده‌ها را بررسی کن.
+2. برای اجرای مثال، آن را در فایلی مثل `example.js` بگذار و `node example.js` را اجرا کن. مثال‌های مستقل را جداگانه اجرا کن.
+3. [پروژهٔ مدیر موجودی](projects/inventory-with-closures.md) را پیاده‌سازی و رفتار آن را با معیارهای پذیرش مقایسه کن. نتیجهٔ تمرین را در [گزارش پیشرفت](progress.md) ثبت کن.
 
 </div>

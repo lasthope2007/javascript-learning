@@ -1,55 +1,74 @@
-# Chapter 05 — Loops
+<div dir="rtl">
 
-**Status:** Completed  
-**Date:** 2026-12-19
+# ۰۵ — حلقه‌ها (Loops)
 
-## 1. What is a loop?
+**وضعیت: Completed** · تکمیل‌شده در ۲۰۲۶-۱۲-۱۹
 
-A loop repeats a block of code while a condition allows it to continue. Loops help avoid writing the same instruction many times.
+## معرفی
 
-## 2. while
+حلقه کاری را تکرار می‌کند. برای شمارش، پیمایش داده‌ها و تولید الگو می‌توان یک دستور را در هر دور روی مقدار تازه اجرا کرد.
 
-Checks its condition before each iteration.
+## توضیح ساده
+
+فرض کن می‌خواهی اعداد ۱ تا ۵ را چاپ کنی. یک شمارنده از ۱ شروع می‌شود، مقدار فعلی را چاپ می‌کند و بالا می‌رود. وقتی شرط ادامه برقرار نباشد، حلقه پایان می‌یابد.
+
+## مفاهیم مهم
+
+- `while` شرط را قبل از اجرا و `do...while` بعد از اجرای بدنه بررسی می‌کند.
+- `for` مقداردهی اولیه، شرط ادامه و به‌روزرسانی شمارنده را کنار هم قرار می‌دهد.
+- `for...of` مقدارهای یک دادهٔ قابل پیمایش را می‌خواند. `for...in` کلیدهای رشته‌ای قابل شمارش شیء، از جمله کلیدهای ارث‌رسیده، را پیمایش می‌کند.
+- `break` حلقه را تمام می‌کند. `continue` از باقی دستورهای دور فعلی می‌گذرد.
+- در حلقهٔ تودرتو، هر دور حلقهٔ بیرونی یک بار چرخهٔ حلقهٔ داخلی را اجرا می‌کند.
+
+## مثال JavaScript
+
+مثال‌های زیر را یکی‌یکی در فایل جدا اجرا کن.
+
+### `while`
+
+<div dir="ltr">
 
 ```javascript
-let i = 1;
+let number = 1;
 
-while (i <= 5) {
-  console.log(i);
-  i++;
+while (number <= 5) {
+  console.log(number);
+  number++;
 }
 ```
 
-## 3. do...while
+</div>
 
-Runs the body first, then checks the condition. Therefore, its body executes at least once.
+### `do...while`
+
+<div dir="ltr">
 
 ```javascript
-let i = 5;
+let number = 5;
 
 do {
-  console.log(i);
-  i++;
-} while (i < 5);
+  console.log(number);
+  number++;
+} while (number < 5);
 ```
 
-## 4. for
+</div>
 
-Useful when the loop has a clear initialization, condition, and update.
+### `for`
+
+<div dir="ltr">
 
 ```javascript
-for (let i = 1; i <= 5; i++) {
-  console.log(i);
+for (let number = 1; number <= 5; number++) {
+  console.log(number);
 }
 ```
 
-- Initialization runs once.
-- Condition is checked before each iteration.
-- Update runs after each iteration.
+</div>
 
-## 5. for...of
+### `for...of`
 
-Iterates over values in an iterable, such as an array or string.
+<div dir="ltr">
 
 ```javascript
 const names = ["Ali", "Sara", "Reza"];
@@ -59,9 +78,11 @@ for (const name of names) {
 }
 ```
 
-## 6. for...in
+</div>
 
-Iterates over enumerable property keys of an object.
+### `for...in`
+
+<div dir="ltr">
 
 ```javascript
 const student = {
@@ -75,51 +96,164 @@ for (const key in student) {
 }
 ```
 
-Use `object[key]` when the key is stored in a variable. For ordinary array iteration, prefer `for...of` or array methods.
+</div>
 
-## 7. break
+### `break`
 
-Stops the loop completely.
+<div dir="ltr">
 
 ```javascript
-for (let i = 1; i <= 20; i++) {
-  if (i === 8) {
+for (let number = 1; number <= 20; number++) {
+  if (number === 8) {
     break;
   }
-  console.log(i);
+  console.log(number);
 }
 ```
 
-## 8. continue
+</div>
 
-Skips the rest of the current iteration and moves to the next one.
+### `continue`
+
+<div dir="ltr">
 
 ```javascript
-for (let i = 1; i <= 10; i++) {
-  if (i % 2 === 0) {
+for (let number = 1; number <= 10; number++) {
+  if (number % 2 === 0) {
     continue;
   }
-  console.log(i);
+  console.log(number);
 }
 ```
 
-## 9. Nested loops
+</div>
 
-A nested loop is a loop inside another loop. The inner loop completes its iterations for each iteration of the outer loop.
+### حلقهٔ تودرتو
+
+<div dir="ltr">
 
 ```javascript
-for (let i = 1; i <= 3; i++) {
+for (let row = 1; row <= 3; row++) {
   let line = "";
 
-  for (let j = 1; j <= 4; j++) {
-    line += j + " ";
+  for (let column = 1; column <= 4; column++) {
+    line += column + " ";
   }
 
-  console.log(line);
+  console.log(line.trimEnd());
 }
 ```
 
-Output:
+</div>
+
+## توضیح کد
+
+- **`while`.** شرط پیش از هر دور بررسی می‌شود. از ۱ شروع می‌کنیم، در هر دور عدد را چاپ می‌کنیم و یک واحد بالا می‌بریم. بعد از رسیدن به ۶، شرط برقرار نیست.
+- **`do...while`.** بدنه پیش از بررسی شرط اجرا می‌شود. ابتدا ۵ چاپ می‌شود و سپس شرط با مقدار ۶ بررسی می‌شود.
+- **`for`.** مقداردهی اول یک بار انجام می‌شود. شرط پیش از هر دور و بخش افزایش پس از هر دور اجرا می‌شود.
+- **`for...of`.** در هر دور، `name` یکی از مقدارهای آرایه را می‌گیرد. همین الگو روی مقدارهای قابل پیمایش دیگری مانند رشته هم کاربرد دارد.
+- **`for...in`.** در هر دور، `key` نام یک ویژگی قابل شمارش است. برای خواندن مقدار مربوط به آن نام از `student[key]` استفاده می‌کنیم.
+- **`break`.** با رسیدن به ۸، `break` قبل از چاپ اجرا می‌شود و کار حلقه پایان می‌یابد.
+- **`continue`.** هنگام رسیدن به یک عدد زوج، `continue` چاپ همان دور را رد می‌کند و حلقه با مقدار بعدی ادامه پیدا می‌کند.
+- **حلقهٔ تودرتو.** حلقهٔ بیرونی سه ردیف می‌سازد. در هر ردیف حلقهٔ داخلی اعداد ۱ تا ۴ را به `line` اضافه می‌کند. پس از پایان حلقهٔ داخلی، ردیف کامل چاپ می‌شود.
+
+## خروجی مورد انتظار
+
+### خروجی `while`
+
+<div dir="ltr">
+
+```text
+1
+2
+3
+4
+5
+```
+
+</div>
+
+### خروجی `do...while`
+
+<div dir="ltr">
+
+```text
+5
+```
+
+</div>
+
+### خروجی `for`
+
+<div dir="ltr">
+
+```text
+1
+2
+3
+4
+5
+```
+
+</div>
+
+### خروجی `for...of`
+
+<div dir="ltr">
+
+```text
+Ali
+Sara
+Reza
+```
+
+</div>
+
+### خروجی `for...in`
+
+<div dir="ltr">
+
+```text
+name Saeed
+age 19
+city Shiraz
+```
+
+</div>
+
+### خروجی `break`
+
+<div dir="ltr">
+
+```text
+1
+2
+3
+4
+5
+6
+7
+```
+
+</div>
+
+### خروجی `continue`
+
+<div dir="ltr">
+
+```text
+1
+3
+5
+7
+9
+```
+
+</div>
+
+### خروجی حلقهٔ تودرتو
+
+<div dir="ltr">
 
 ```text
 1 2 3 4
@@ -127,63 +261,29 @@ Output:
 1 2 3 4
 ```
 
-In this example, `i` controls the rows and `j` controls the values inside each row. Moving `console.log(line)` outside the inner loop prints one completed row at a time.
+</div>
 
-## 10. Infinite loops
+## اشتباه‌های رایج
 
-An infinite loop continues because its stopping condition never becomes false. A common cause is forgetting to update the counter.
+- فراموش‌کردن تغییر شمارنده در `while` که می‌تواند شرط را همیشه برقرار نگه دارد و حلقهٔ بی‌پایان بسازد.
+- استفاده از `for...in` برای خواندن مقدارهای آرایه. برای این کار `for...of` مناسب است.
+- چاپ ردیف داخل حلقهٔ داخلی که به‌جای یک خط کامل، چند نسخه از ردیف نیمه‌کاره تولید می‌کند.
 
-```javascript
-let i = 1;
+## تمرین عملی
 
-while (i <= 5) {
-  console.log(i);
-  i++; // update the counter
-}
-```
+تمرین‌های ثبت‌شده شامل شمارش رو به جلو و عقب، محاسبهٔ جمع بازه و اعداد زوج، پیدا کردن مضرب‌ها، پیمایش آرایه و رشته و کلیدهای شیء، استفاده از `break` و `continue`، جدول ضرب و الگوهای عدد و ستاره بودند.
 
-Always check that the loop can eventually reach its stopping condition.
+**Number & Pattern Generator** به‌صورت مجموعه‌ای از تمرین‌های جداگانه انجام شد. پس از مثال‌های راهنمایی‌شده، یک الگوی مشابه با حلقهٔ تودرتو به‌طور مستقل حل شد.
 
-## 11. Practice completed
+برای مرور، مثال ردیف‌ها را تغییر بده تا دو ردیف و پنج ستون چاپ کند.
 
-The chapter practice included:
+## معیار پایان
 
-- Counting forward and backward.
-- Calculating sums of ranges and even numbers.
-- Finding and counting multiples.
-- Iterating over arrays, strings, and object properties.
-- Using `break` and `continue`.
-- Creating a multiplication table with nested loops.
-- Generating number and star patterns.
+- [x] قالب مناسب حلقه را انتخاب و شرط توقف را مشخص کند.
+- [x] در تمرین‌های فیلترکردن داده‌ها، پیمایش و شمارش از حلقه و کنترل جریان استفاده کند.
+- [x] یک الگوی پایه با حلقهٔ تودرتو به‌طور مستقل بنویسد.
+- [ ] برای تقویت مهارت، یک الگوی پیچیده‌تر با حلقهٔ تودرتو مستقل حل کند.
 
-### Final practice: Number & Pattern Generator
+[درس بعدی — توابع](06-functions.md)
 
-The final work was completed as a collection of focused exercises rather than one integrated menu-driven program. The basic nested-loop pattern was also solved independently after guided examples.
-
-Example pattern:
-
-```javascript
-for (let i = 1; i <= 3; i++) {
-  let line = "";
-
-  for (let j = 1; j <= 4; j++) {
-    line += j + " ";
-  }
-
-  console.log(line);
-}
-```
-
-Output:
-
-```text
-1 2 3 4
-1 2 3 4
-1 2 3 4
-```
-
-## Completion check
-
-Chapter 05 is marked complete. More independent practice with complex nested-loop patterns can be revisited later.
-
-**Next chapter:** Chapter 06 — Functions.
+</div>

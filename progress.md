@@ -1,45 +1,52 @@
-# Learning Progress
+<div dir="rtl">
 
-> Completed roadmap topics: **5 / 12**  
-> Topics in progress: **0**  
-> Overall completion: **42%**
+# گزارش پیشرفت یادگیری
 
-![Progress chart](assets/progress.svg)
+## وضعیت فعلی
 
-## Completion log
+**Closure — In Progress.** مفهوم Closure درک شده و پیاده‌سازی عملی در جریان است (Conceptually understood — practical implementation in progress). دانشجو می‌داند تابع داخلی به متغیرهای تابع بیرونی دسترسی دارد و این دسترسی پس از بازگشت تابع داخلی ادامه پیدا می‌کند. او استقلال دو شمارندهٔ ساخته‌شده با فراخوانی‌های جداگانه را درک کرده و خروجی مثال آن‌ها را درست پیش‌بینی کرده است. توانایی پیاده‌سازی مستقل هنوز ارزیابی نشده است.
 
-| Topic | Status | Notes |
-|---|---|---|
-| JavaScript fundamentals | ✅ Completed | Core JavaScript introduction and basic program structure. |
-| Variables and data types | ✅ Completed | Variables and foundational values/data types. |
-| Operators and expressions | ✅ Completed | Arithmetic, comparison, and logical expressions. |
-| Conditions | ✅ Completed | if/else, else if, nested if, comparison and logical operators, switch/case, ternary, truthy/falsy, and Student Grade System project. |
-| Loops | ✅ Completed | while, do...while, for, for...of, for...in, break, continue, nested loops, loop counters, sums, multiples, multiplication table, and number/star pattern exercises. |
-| Functions | ⬜ Not started | Next chapter. |
-| Arrays and objects | ⬜ Not started | |
-| DOM and events | ⬜ Not started | |
-| Modern JavaScript (ES6+) | ⬜ Not started | |
-| Async JavaScript and Fetch API | ⬜ Not started | |
-| Modules, error handling, and tools | ⬜ Not started | |
-| Practical projects | ⬜ Not started | |
+قدم بعدی، ساخت [مدیر موجودی با Closure](projects/inventory-with-closures.md) و بررسی معیارهای پذیرش آن است.
 
-## Latest milestone
+## معنی وضعیت‌ها
 
-**Chapter 05 — Loops** completed on 2026-12-19.
+| وضعیت | معیار |
+| --- | --- |
+| Completed | یادگیری موضوع بر اساس سابقهٔ موجود تأیید شده است. |
+| In Progress | یادگیری یا ارزیابی عملی موضوع در جریان است. |
+| Not Started | مطالعهٔ متمرکز موضوع شروع نشده است. |
+| Needs Practice | در تمرین، مهارت مشخصی برای تقویت شناسایی شده است. |
 
-Practice included countdowns, even and odd numbers, range sums, counting multiples, array/string iteration, object-key iteration, break/continue, multiplication tables, and nested-loop patterns.
+## موضوع‌های مطالعه‌شده
 
-The final Number & Pattern Generator work was completed as a set of focused exercises, not as one integrated menu-driven application. Some advanced pattern logic was demonstrated with guidance; independent practice confirmed the basic nested-loop pattern structure.
+| موضوع | وضعیت | سابقه |
+| --- | --- | --- |
+| مبانی JavaScript، متغیرها و انواع دادهٔ پایه | Completed | موضوع‌های مبانی، متغیرها و انواع داده در گزارش قبلی تکمیل شده‌اند. |
+| عملگرها و عبارت‌ها | Completed | عملگرهای حسابی، مقایسه‌ای و منطقی در سابقهٔ یادگیری ثبت شده‌اند. |
+| شرط‌ها | Completed | شرط‌های چندشاخه و تو‌در‌تو و پروژهٔ Student Grade System ثبت شده‌اند. [یادداشت شرط‌ها](lessons/04-conditions.md) |
+| حلقه‌ها | Completed | شمارش، جمع، مضرب‌ها، جدول ضرب و الگوهای تودرتو تمرین شده‌اند. [یادداشت حلقه‌ها](lessons/05-loops.md) |
+| الگوهای پیچیده با حلقه‌های تودرتو | Needs Practice | ساختار پایه به‌طور مستقل تمرین شده و منطق بعضی الگوهای پیشرفته با راهنمایی مرور شده است. |
+| توابع، پارامترها و مقدار بازگشتی | Completed | در شرح وضعیت یادگیری به‌عنوان موضوع آموخته‌شده ثبت شده‌اند. [یادداشت توابع](lessons/06-functions.md) |
+| Arrow Function | Completed | در شرح وضعیت یادگیری به‌عنوان موضوع آموخته‌شده ثبت شده است. [یادداشت Arrow Function](lessons/07-arrow-functions.md) |
+| Scope سراسری، تابع و بلوک | Completed | در شرح وضعیت یادگیری به‌عنوان موضوع‌های آموخته‌شده ثبت شده‌اند. [یادداشت Scope](lessons/08-scope.md) |
+| Scope Chain و Shadowing | Completed | در شرح وضعیت یادگیری به‌عنوان موضوع‌های آموخته‌شده ثبت شده‌اند. [Scope Chain](lessons/09-scope-chain.md) و [Shadowing](lessons/10-shadowing.md) |
+| Closure | In Progress | مفهوم و پیش‌بینی خروجی تأیید شده‌اند. ارزیابی پیاده‌سازی مستقل در پیش است. [یادداشت Closure](lessons/11-closures.md) |
 
-## Next step
+## وضعیت مراحل نقشهٔ راه
 
-Start **Chapter 06 — Functions**.
+| مرحله‌ها | وضعیت | تعداد |
+| --- | --- | ---: |
+| ۱ و ۲ — مبانی و توابع | Completed | ۲ |
+| ۳ — Scope و Closure | In Progress | ۱ |
+| ۴ تا ۲۰ — از آرایه‌ها و اشیا تا پروژه‌های بک‌اند | Not Started | ۱۷ |
 
-## Update rules
+نشان پیشرفت بر اساس **۲ مرحلهٔ تکمیل‌شده از ۲۰ مرحلهٔ [نقشهٔ راه](ROADMAP.md)** محاسبه شده است. هر مرحله یک بار شمرده می‌شود. مسائل تکمیلی مانند الگوهای پیچیدهٔ حلقه‌ها در جدول موضوع‌ها ثبت می‌شوند.
 
-1. A topic is complete only after its concepts and exercises are understood.
-2. Update the table and chart together.
-3. Keep a short note of the latest lesson or practice session.
-4. Do not count topics that have only been introduced as completed.
+## سابقهٔ تمرین
 
-**Last updated:** 2026-12-19
+- **۲۰۲۶-۱۲-۱۹ — شرط‌ها.** پروژهٔ Student Grade System اعتبارسنجی بازه و دسته‌بندی نمره را تمرین کرد.
+- **۲۰۲۶-۱۲-۱۹ — حلقه‌ها.** Number & Pattern Generator به‌صورت مجموعه‌ای از تمرین‌های جداگانه انجام شد. پس از مثال‌های راهنمایی‌شده، یک الگوی مشابه با حلقهٔ تودرتو به‌طور مستقل حل شد.
+
+پس از هر تمرین، شواهد را با نتیجه و میزان راهنمایی ثبت کن. وقتی وضعیت مرحله‌ای تغییر کرد، معیارهای [نقشهٔ راه](ROADMAP.md) و نشان پیشرفت در [صفحهٔ اصلی](README.md) را هم به‌روز کن.
+
+</div>

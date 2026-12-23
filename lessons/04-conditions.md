@@ -1,33 +1,32 @@
-# Conditions — شرط‌ها
+<div dir="rtl">
 
-**Status:** ✅ Completed  
-**Completed:** 2026-12-19  
-**Project:** Student Grade System
+# ۰۴ — شرط‌ها (Conditions)
 
-## Concepts covered
+**وضعیت: Completed** · تکمیل‌شده در ۲۰۲۶-۱۲-۱۹
 
-- [x] `if` — اجرای کد بر اساس یک شرط
-- [x] `else` — مسیر جایگزین وقتی شرط برقرار نیست
-- [x] `else if` — بررسی چند شرط به‌ترتیب
-- [x] ترتیب بررسی شرط‌ها؛ اولین شرط درست انتخاب می‌شود.
-- [x] تفاوت عملگرها:
-  - `=` برای مقداردهی
-  - `==` برای مقایسه همراه با تبدیل نوع احتمالی
-  - `===` برای مقایسه سخت‌گیرانه مقدار و نوع
-- [x] عملگرهای منطقی:
-  - `&&` — AND؛ همه شرط‌ها باید درست باشند.
-  - `||` — OR؛ کافی است حداقل یکی درست باشد.
-  - `!` — NOT؛ نتیجه منطقی را برعکس می‌کند.
-- [x] ترکیب چند شرط
-- [x] Nested If — قرار دادن یک شرط داخل شرط دیگر
-- [x] `switch / case` و نقش `break`
-- [x] Ternary operator — شکل کوتاه شرط با `? :`
-- [x] Truthy و Falsy — بررسی تبدیل مقادیر به Boolean در شرط‌ها
+## معرفی
 
-## Example: validate a score
+شرط‌ها به برنامه اجازه می‌دهند بر اساس ورودی تصمیم بگیرد. یکی از کاربردهایشان بررسی معتبر بودن نمره و دسته‌بندی آن است.
+
+## توضیح ساده
+
+با `if` می‌گویی چه کاری هنگام برقرار بودن شرط انجام شود. برای حالت‌های دیگر می‌توانی از `else if` و `else` استفاده کنی. در یک زنجیرهٔ شرطی، اولین شاخه‌ای که شرط آن برقرار باشد اجرا می‌شود.
+
+## مفاهیم مهم
+
+- `=` برای مقداردهی است. `==` می‌تواند هنگام مقایسه نوع داده را تبدیل کند. `===` نوع و مقدار را بدون تبدیل مقایسه می‌کند.
+- برای `&&` هر دو شرط باید برقرار باشند. برای `||` برقرار بودن دست‌کم یکی از دو شرط کافی است. `!` نتیجهٔ منطقی را برعکس می‌کند.
+- با شرط تو‌در‌تو می‌توان تصمیم دوم را به نتیجهٔ تصمیم اول وابسته کرد.
+- در `switch`، دستور `break` معمولاً جلوی ادامهٔ اجرا در شاخهٔ بعدی را می‌گیرد.
+- عبارت سه‌تایی `? :` یکی از دو مقدار را بر اساس شرط برمی‌گرداند.
+- شرط می‌تواند مقادیر Truthy و Falsy را به‌عنوان درست یا نادرست ارزیابی کند.
+
+## مثال JavaScript
+
+<div dir="ltr">
 
 ```javascript
-let score = 21;
+const score = 21;
 
 if (score <= 20 && score >= 0) {
   if (score >= 18) {
@@ -40,23 +39,42 @@ if (score <= 20 && score >= 0) {
 }
 ```
 
-**Expected output:** `Invalid score`
+</div>
 
-The range check must happen before grade classification so values outside the valid range are rejected.
+## توضیح کد
 
-## Practical project: Student Grade System
+1. شرط بیرونی بررسی می‌کند که نمره بین صفر و بیست باشد.
+2. مقدار `21` از شرط بازه عبور نمی‌کند و شاخهٔ `else` بیرونی اجرا می‌شود.
+3. شرط دسته‌بندی `score >= 18` فقط برای نمرهٔ معتبر بررسی می‌شود.
 
-A small program applying conditional logic to classify a student's score. The project brought together range validation, comparison, and conditional branches.
+## خروجی مورد انتظار
 
-## Completion checklist
+<div dir="ltr">
 
-- [x] Explain and write if/else/else if
-- [x] Arrange conditions in the correct order
-- [x] Use comparison and logical operators
-- [x] Write nested conditions
-- [x] Use switch/case and break
-- [x] Use the ternary operator
-- [x] Understand truthy/falsy values
-- [x] Complete the Student Grade System project
+```text
+Invalid score
+```
 
-**Chapter 04 is complete. Next: Chapter 05 — Loops.**
+</div>
+
+## اشتباه‌های رایج
+
+- دسته‌بندی نمره پیش از بررسی بازه که ممکن است مقدار نامعتبر را در گروه نمره‌های برتر قرار دهد.
+- استفاده از `=` به‌جای `===` یا جا انداختن `break` در شاخه‌ای که باید به پایان برسد.
+
+## تمرین عملی
+
+پروژهٔ **Student Grade System** در این درس انجام شد. برنامه با بررسی بازهٔ ورودی و ترکیب شاخه‌های شرطی، نمره را دسته‌بندی می‌کرد.
+
+برای مرور، ورودی‌های `0`، `18`، `20` و `21` را در مثال بالا امتحان کن و پیش از اجرا مسیر هر ورودی را مشخص کن.
+
+## معیار پایان
+
+- [x] شاخه‌های `if`، `else if` و `else` را با ترتیب مناسب بنویسد.
+- [x] از عملگرهای مقایسه‌ای و منطقی و شرط تو‌در‌تو استفاده کند.
+- [x] نقش `break` در `switch`، کاربرد عبارت سه‌تایی و مقادیر Truthy و Falsy را توضیح دهد.
+- [x] دسته‌بندی و اعتبارسنجی نمره را در پروژهٔ Student Grade System به کار ببرد.
+
+[درس بعدی — حلقه‌ها](05-loops.md)
+
+</div>
