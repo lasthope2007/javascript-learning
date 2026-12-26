@@ -8,7 +8,7 @@
 
 [Learning Progress](progress.md) · [Lessons](lessons/README.md)
 
-![50% complete (8 of 16 topics). In progress: Callbacks.](assets/progress.svg?v=callbacks-20261224)
+![59% complete (10 of 17 topics). In progress: Objects.](assets/progress.svg?v=objects-20261226)
 
 </div>
 
@@ -35,24 +35,27 @@ This repository is our single source of truth for learning JavaScript.
 | 06.1 | Functions, parameters, return values, and arrow functions | ✅ Completed |
 | 06.2 | Scope, scope chain, and shadowing | ✅ Completed |
 | 06.3 | Closures | ✅ Completed |
-| 06.4 | Callbacks | 🟡 In Progress |
+| 06.4 | Callbacks | ✅ Completed |
 | 06.5 | Higher-order functions | ⬜ Not Started |
-| 07 | Arrays and objects | ⬜ Not Started |
-| 08 | DOM and events | ⬜ Not Started |
-| 09 | Modern JavaScript (ES6+) | ⬜ Not Started |
-| 10 | Async JavaScript and Fetch API | ⬜ Not Started |
-| 11 | Modules, error handling, and tools | ⬜ Not Started |
-| 12 | Practical projects | ⬜ Not Started |
+| 07 | Arrays | ✅ Completed |
+| 08 | Objects | 🟡 In Progress |
+| 09 | DOM and events | ⬜ Not Started |
+| 10 | Modern JavaScript (ES6+) | ⬜ Not Started |
+| 11 | Async JavaScript and Fetch API | ⬜ Not Started |
+| 12 | Modules, error handling, and tools | ⬜ Not Started |
+| 13 | Practical projects | ⬜ Not Started |
 
 > We only mark a topic complete after its concepts and exercises are understood.
 
 ## Latest milestone
 
-Functions, parameters, return values, and arrow functions are complete, along with scope, the scope chain, and shadowing. Closures have been learned and practiced.
+Arrays have been studied through array creation, indexing, length, mutation methods, searching, slicing/splicing, iteration, transformation, filtering, reduction, condition checks, and sorting.
+
+The core Objects lessons have also been covered: object properties, dot/bracket access, adding/updating/deleting properties, methods and `this`, `for...in`, destructuring, spread/rest, and optional chaining. Objects remain **In Progress** until the combined practice exercises are completed.
 
 ## Current focus and next steps
 
-Continue practicing callbacks by passing a function as an argument and calling it from another function. Next, study higher-order functions that accept or return functions, then apply callbacks to array methods while studying arrays and objects.
+Finish practical, combined Objects exercises. Then continue with higher-order functions and the remaining JavaScript roadmap topics.
 
 ## Update workflow
 
