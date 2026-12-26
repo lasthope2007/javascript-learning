@@ -8,7 +8,7 @@
 
 [Learning Progress](progress.md) · [Lessons](lessons/README.md)
 
-![59% complete (10 of 17 topics). In progress: Objects.](assets/progress.svg?v=objects-20261226)
+![54% complete (7 of 13 topics).](assets/progress.svg?v=combined-20261226)
 
 </div>
 
@@ -32,30 +32,24 @@ This repository is our single source of truth for learning JavaScript.
 | 03 | Operators and expressions | ✅ Completed |
 | 04 | Conditions | ✅ Completed |
 | 05 | Loops | ✅ Completed |
-| 06.1 | Functions, parameters, return values, and arrow functions | ✅ Completed |
-| 06.2 | Scope, scope chain, and shadowing | ✅ Completed |
-| 06.3 | Closures | ✅ Completed |
-| 06.4 | Callbacks | ✅ Completed |
-| 06.5 | Higher-order functions | ⬜ Not Started |
-| 07 | Arrays | ✅ Completed |
-| 08 | Objects | 🟡 In Progress |
+| 06 | Functions, scope, closures, and callbacks | ✅ Completed |
+| 07 | Higher-order functions | ⬜ Not Started |
+| 08 | Arrays and Objects | ✅ Completed |
 | 09 | DOM and events | ⬜ Not Started |
 | 10 | Modern JavaScript (ES6+) | ⬜ Not Started |
 | 11 | Async JavaScript and Fetch API | ⬜ Not Started |
 | 12 | Modules, error handling, and tools | ⬜ Not Started |
 | 13 | Practical projects | ⬜ Not Started |
 
-> We only mark a topic complete after its concepts and exercises are understood.
-
 ## Latest milestone
 
-Arrays have been studied through array creation, indexing, length, mutation methods, searching, slicing/splicing, iteration, transformation, filtering, reduction, condition checks, and sorting.
+**Functions — completed:** function declarations and expressions, parameters and arguments, return values, arrow functions, scope and scope chain, shadowing, closures, and callbacks.
 
-The core Objects lessons have also been covered: object properties, dot/bracket access, adding/updating/deleting properties, methods and `this`, `for...in`, destructuring, spread/rest, and optional chaining. Objects remain **In Progress** until the combined practice exercises are completed.
+**Arrays and Objects — completed:** array creation and indexing, length, mutation and search methods, slice/splice, iteration and transformation methods, filtering, reduction, conditions and sorting; object properties and access, adding/updating/deleting properties, methods and `this`, `for...in`, destructuring, spread/rest, and optional chaining.
 
 ## Current focus and next steps
 
-Finish practical, combined Objects exercises. Then continue with higher-order functions and the remaining JavaScript roadmap topics.
+The next topic is **Higher-order functions**, followed by DOM and events and the remaining JavaScript roadmap.
 
 ## Update workflow
 
