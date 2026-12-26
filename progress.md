@@ -1,11 +1,11 @@
 # Learning Progress
 
-> - Completed roadmap topics: **7 / 13**
+> - Completed roadmap topics: **7 / 12**
 > - Topics in progress: **0**
-> - Topics not started: **6**
-> - Overall completion: **54%**
+> - Topics not started: **5**
+> - Overall completion: **58%**
 
-![54% complete (7 of 13 topics).](assets/progress.svg?v=combined-20261226)
+![58% complete (7 of 12 topics).](assets/progress.svg?v=merged-functions-20261226)
 
 ## Completion log
 
@@ -16,8 +16,7 @@
 | Operators and expressions | ✅ Completed | Arithmetic, comparison, and logical expressions. |
 | Conditions | ✅ Completed | if/else, else if, nested if, comparison and logical operators, switch/case, ternary, truthy/falsy, and Student Grade System project. |
 | Loops | ✅ Completed | while, do...while, for, for...of, for...in, break, continue, nested loops, loop counters, sums, multiples, multiplication table, and number/star pattern exercises. |
-| Functions, scope, closures, and callbacks | ✅ Completed | Function declarations and calls, parameters and arguments, return values, function expressions, arrow functions, scope and scope chain, shadowing, closures, and callbacks. |
-| Higher-order functions | ⬜ Not Started | Dedicated study of functions that accept other functions as arguments or return functions. |
+| Functions, scope, closures, callbacks, and higher-order functions | ✅ Completed | Function declarations and calls, parameters and arguments, return values, function expressions, arrow functions, scope and scope chain, shadowing, closures, callbacks, and higher-order functions. |
 | Arrays and Objects | ✅ Completed | Arrays: creation, indexing, length, push/pop/shift/unshift, indexOf/includes, slice/splice, forEach/map/filter/find/reduce/some/every/sort. Objects: properties and access, add/update/delete, methods and this, for...in, destructuring, spread/rest, and optional chaining. |
 | DOM and events | ⬜ Not Started | Select and update elements, handle events, and work with forms. |
 | Modern JavaScript (ES6+) | ⬜ Not Started | Continue with template literals, destructuring, rest and spread, and classes. |
@@ -27,9 +26,9 @@
 
 ## Latest milestone — 2026-12-26
 
-- **Functions completed:** consolidated the former 06.1–06.4 entries into one completed topic covering functions, scope, closures, and callbacks.
-- **Arrays and Objects completed:** combined both into one completed roadmap topic, as requested.
-- **Next topic:** Higher-order functions.
+- **Functions completed:** merged the former Functions, Scope, Closures, Callbacks, and Higher-order functions entries into one completed topic, as requested.
+- **Arrays and Objects completed:** kept both together as one completed roadmap topic.
+- **Next topic:** DOM and events.
 
 ## Update rules
 
