@@ -6,6 +6,8 @@ Each lesson is added here as a separate Markdown file as we reach it.
 
 - [04 — Conditions](04-conditions.md)
 - [05 — Loops](05-loops.md)
+- [08 — DOM and Events](08-dom-and-events.md)
+- [09 — Modern JavaScript (ES6+)](09-modern-javascript.md)
 
 ## Lesson format
 
