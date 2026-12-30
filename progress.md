@@ -5,7 +5,7 @@
 > - Topics not started: **3**
 > - Overall completion: **75%**
 
-![75% complete (9 of 12 topics).](assets/progress.svg?v=20261230-75)
+![75% complete (9 of 12 topics).](assets/progress.svg?v=20261230-75-final)
 
 ## Completion log
 
