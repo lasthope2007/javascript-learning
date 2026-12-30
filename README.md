@@ -8,7 +8,7 @@
 
 [Learning Progress](progress.md) · [Lessons](lessons/README.md)
 
-![75% complete (9 of 12 topics).](assets/progress.svg?v=20261230-75)
+![75% complete (9 of 12 topics).](assets/progress.svg?v=20261230-75-final)
 
 </div>
 
